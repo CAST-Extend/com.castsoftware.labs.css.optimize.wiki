@@ -10,7 +10,6 @@ The extension is published under GNU LGPL v3 open source license
 - [Introduction](#introduction)
 - [In what situation should you install this extension?](#situation)
   * [Use cases](#use-cases)
-- [SQL Server  versions compatibility](#sql-server--versions-compatibility)
 - [CAST AIP compatibility](#cast-aip-compatibility)
 - [Supported DBMS servers](#supported-dbms-servers)
 - [Configuration instructions](#configuration-instructions)
