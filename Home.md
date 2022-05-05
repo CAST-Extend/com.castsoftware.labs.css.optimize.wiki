@@ -46,7 +46,7 @@ If application size is huge and you want to optimise schema's after analysis and
 
 ## Use cases
 
-This extension optimises the local and centeal schema's after analysis and after snapshot. This helps to reclaim the unused disk space.
+This extension optimises the local and Central Schema's after analysis and after snapshot. This helps to reclaim the disk space.
 
 https://www.postgresql.org/docs/current/routine-vacuuming.html
 
@@ -69,7 +69,6 @@ It relies on Extension SDK API, and comes with its own AIP upgrade (backward com
 # Supported DBMS servers
 
 This extension is compatible with the following DBMS servers (hosting the Analysis Service):
-
 
 
 | CAST AIP release       | CSS3 | CSS4 | PG on Linux|
